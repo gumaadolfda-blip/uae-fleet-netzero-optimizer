@@ -1,0 +1,5 @@
+scenario,co2e_tonnes,co2e_saved_t,co2e_cut_pct,diesel_aed,aed_saved
+Baseline (100% HGV Mineral),8346.42,0.0,0.0,9374758.85,0.0
+S1: 20% Right-Sizing (HGV→Rigid),8250.87,95.55,1.14,9267434.3,107324.55
+S2: 35% Rigid + 50% Bio + 5% KM Cut,7649.29,697.13,8.35,8727593.84,647165.01
+S3: NetZero Push (50% Rigid + 100% Bio + 10% KM Cut),7069.62,1276.8,15.3,8195802.72,1178956.13
