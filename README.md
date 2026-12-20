@@ -28,8 +28,8 @@ A modular two-notebook analytics project quantifying baseline **CO2e emissions**
   4. `Jebel Ali (JAFZA) → Sharjah Industrial` (62 km) — **0.417** | 1,258.48 t CO2e | 1.41M AED
   5. `Khalifa Port (Abu Dhabi) → Mussafah Industrial` (38 km) — **0.000** | 766.76 t CO2e | 0.86M AED
 
-p1_corridor_baseline_co2e.png
-p1_priority_ranking.png
+![Baseline Corridor Emissions](p1_corridor_baseline_co2e.png)
+![Corridor Priority Ranking](p1_priority_ranking.png)
 
 ---
 
@@ -50,8 +50,8 @@ p1_priority_ranking.png
 | **S2 (50% Bio-Blend)** | 647,165.01 | 428,975.16 | 210,785.32 |
 | **S3 (100% Bio-Blend)** | 1,178,956.13 | 769,165.99 | 359,375.85 |
 
-![Scenario Emissions Comparison](artifacts/charts/p1_scenario_emissions_co2e.png)
-![Scenario Diesel Savings](artifacts/charts/p1_scenario_diesel_savings_aed.png)
+![Scenario Emissions Comparison](p1_scenario_emissions_co2e.png)
+![Scenario Diesel Savings](p1_scenario_diesel_savings_aed.png)
 
 ---
 
